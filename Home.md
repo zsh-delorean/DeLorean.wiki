@@ -2,7 +2,7 @@
 
 DeLorean sequences only the circuits configured in [`flux-capacitor.zsh`][].
 
-Most configurations are self-explanatory, and documented in detail within the corresponding circuit repository.
+Most configurations are self-explanatory or documented at the corresponding circuit repository.
 
 ## Circuits
 
