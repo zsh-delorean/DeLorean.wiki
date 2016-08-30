@@ -1,4 +1,4 @@
-## Flux Capacitor
+## Flux capacitor
 
 DeLorean uses the circuits configured in [`flux-capacitor.zsh`][].
 
