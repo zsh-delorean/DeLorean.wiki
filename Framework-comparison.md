@@ -1,5 +1,5 @@
-| DeLorean  | Oh My Zsh | Prezto | Feature |
-|:---------:|:---------:|:------:| ------- |
+| DeLorean  | Oh My Zsh | Prezto | Benefit |
+|:---------:|:---------:|:------:|:------- |
 | Circuit   | Plugin    | Module | Component naming convention 
 | ✓         |           |        | Built for speed/ease of use
 | ✓         | ✓         | ✓      | Dynamical component loading
