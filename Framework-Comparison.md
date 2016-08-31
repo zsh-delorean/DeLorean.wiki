@@ -1,3 +1,5 @@
+The following table compares DeLorean with [Prezto][] and [Oh My Zsh][], the two overwhelmingly popular frameworks that DeLorean is primarily based on.
+
 | DeLorean | Prezto  | Oh My Zsh | Benefit |
 |:--------:|:-------:|:---------:|:------- |
 |_Circuits_|_Modules_|_Plugins_  | Component naming convention 
@@ -17,3 +19,6 @@
 | ✓        |         |           | Aggressive variable caching
 | ✓        |         |           | Built for speed/ease of use
 | ✓        |         |           | Entertaining movie references
+
+[Prezto]: https://github.com/sorin-ionescu/prezto
+[Oh My Zsh]: https://github.com/robbyrussell/oh-my-zsh
