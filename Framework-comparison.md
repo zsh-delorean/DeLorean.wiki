@@ -1,6 +1,6 @@
 | DeLorean | Prezto  | Oh My Zsh | Benefit |
 |:--------:|:-------:|:---------:|:------- |
-| Circuits | Modules | Plugins   | Component naming convention 
+|_Circuits_|_Modules_|_Plugins_  | Component naming convention 
 |          | ✓       | ✓         | Tightly coupled with themes
 | ✓        | ✓       | ✓         | Dynamical component loading
 | ✓        | ✓       |           | Customizations saved in git
