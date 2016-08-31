@@ -18,7 +18,7 @@ To share a circuit you've created, please add it to the [Community Circuits][] p
 
 ## FPATH blacklist
 
-The `$fpath` blacklist is core to DeLorean and allows for non-destructive optimization of Zsh.
+The `$fpath` blacklist is core to DeLorean, and allows for non-destructive optimization of Zsh.
 
 Read more at the [FPATH blacklist][] page.
 
