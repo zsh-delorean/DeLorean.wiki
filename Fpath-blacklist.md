@@ -16,7 +16,7 @@ Additionally, understanding what's available to blacklist unveils what Zsh has t
 These are the default completions that come with ZSH version 5.2
 
 | Completion File              | ZSH | Description  |
-| ---------------------------- |:---:| ------------ |
+|:---------------------------- |:---:|:------------ |
 | `_SUSEconfig`                |     | Configure SUSE LINUX.
 | `_a2ps`                      |     | GNU a2ps is an Any to PostScript filter.
 | `_a2utils`                   |     | Apache enable/disable module/site.
