@@ -23,9 +23,9 @@ The `$fpath` blacklist is core to DeLorean, and allows for non-destructive optim
 Read more at the [FPATH blacklist][] page.
 
 [`flux-capacitor.zsh`]: ../blob/master/ZDOTDIR/flux-capacitor.zsh
-[DeLorean Circuits]: delorean-circuits
-[Community Circuits]: community-circuits
+[DeLorean Circuits]: Delorean-Circuits
+[Community Circuits]: Community-Circuits
 [core set of circuits]: ../#circuits
 [sorin-ionescu/prezto]: ../../../sorin-ionescu/prezto
-[FPATH blacklist]: ../FPATH-blacklist
-[Framework Comparison]: ../Framework-Comparison
+[FPATH blacklist]: FPATH-blacklist
+[Framework Comparison]: Framework-Comparison
