@@ -1,4 +1,4 @@
-The following table compares DeLorean with [Prezto][] and [Oh My Zsh][], the two overwhelmingly popular Zsh configuration frameworks that DeLorean is originally based on.
+The following table compares **DeLorean** with [Prezto][] and [Oh My Zsh][], the two overwhelmingly popular Zsh configuration frameworks that DeLorean is originally based on.
 
 | DeLorean | Prezto  | Oh My Zsh | Benefit |
 |:--------:|:-------:|:---------:|:------- |
