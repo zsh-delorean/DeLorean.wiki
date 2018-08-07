@@ -1,34 +1,32 @@
 ## Core
 
-  1. [environment][]
+  1. [environment][] **(always first)**
+  1. [editor][] **(before any `keybind`)**
   1. [utility][]
-  1. [completion][]
-  1. [git][]
-  1. [hub][]
-  1. [editor][]
   1. [history][]
   1. [terminal][]
   1. [directory][]
+  1. [completion][] **(after `utility`)**
   1. [syntax-highlighting][]
-  1. [history-substring-search][]
-  1. [prompt-pure][]
+  1. [history-substring-search][] **(after `syntax-highlighting`)**
+  1. [git][]
+  1. [hub][]
+  1. [prompt-pure][] **(usually last)**
 
 ## Additional
 
   1. [iTerm2][]
 
 [environment]: ../../circuit-environment
-[utility]: ../../circuit-utility
-[completion]: ../../circuit-completion
-[git]: ../../circuit-git
-[hub]: ../../circuit-hub
 [editor]: ../../circuit-editor
+[utility]: ../../circuit-utility
 [history]: ../../circuit-history
 [terminal]: ../../circuit-terminal
 [directory]: ../../circuit-directory
+[completion]: ../../circuit-completion
 [syntax-highlighting]: ../../circuit-syntax-highlighting
 [history-substring-search]: ../../circuit-history-substring-search
+[git]: ../../circuit-git
+[hub]: ../../circuit-hub
 [prompt-pure]: ../../circuit-prompt-pure
-[pure]: ../../circuit-prompt
-
 [iterm2]: ../../circuit-iterm2
